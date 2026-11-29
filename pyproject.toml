@@ -1,0 +1,9 @@
+[project]
+name = "quwenyu"
+version = "0.1.0"
+description = "趋稳域（万流归海，趋稳成域）"
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
