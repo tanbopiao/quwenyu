@@ -1,0 +1,35 @@
+{
+  "schema": "daotong-operator/v1",
+  "name": "quwenyu",
+  "title": "趋稳域",
+  "motto": "万流归海，趋稳成域",
+  "ontology": "稳态判定体：带内即稳，越带即漂；漂则给趋稳动作，不给结论。",
+  "operators": [
+    "quwenyu.assess.v1"
+  ],
+  "mcp_tools": [
+    "assess"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "protocol": "JSON-RPC 2.0",
+    "entry": "mcp_server.py",
+    "dependencies": []
+  },
+  "license": "MIT",
+  "repos": [
+    "https://cnb.cool/zongyuanroot/quwenyu"
+  ],
+  "catalog": "https://www.huodouai.com/daotong/daotong-catalog.json",
+  "keywords": [
+    "道统",
+    "宗源",
+    "MCP",
+    "Model-Context-Protocol",
+    "AI-Agent",
+    "算子",
+    "ZONGYUAN",
+    "quwenyu",
+    "趋稳域"
+  ]
+}
