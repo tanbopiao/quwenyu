@@ -15,3 +15,6 @@ def assess(metrics: Dict[str, float], band: Dict[str, Tuple[float, float]]) -> D
         elif v > hi:
             drift[k] = round(v - hi, 9); actions[k] = "lower"
     return {"stable": not drift, "drift": drift, "actions": actions}
+
+DISPATCH = {"assess": assess}
+TOOLS_META = {"assess": {"desc": "趋稳域稳态判定（band 用 [下限, 上限] 数组）", "schema": {"type": "object", "properties": {"metrics": {"type": "object"}, "band": {"type": "object"}}, "required": ["metrics", "band"]}}}
